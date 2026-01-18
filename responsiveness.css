@@ -1,0 +1,376 @@
+  @import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  :root {
+    --font-inter: "Inter", sans-serif;
+  }
+
+@media screen and (max-width: 768px) {
+
+  /* header section start  */
+
+  .header {
+    background-color: black;
+    min-height: 100vh;
+  }
+
+  .left-nav div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .left-nav div img {
+    width: 80%;
+  }
+
+  .left-nav span {
+    display: none;
+  }
+
+  .right-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .flag-div {
+    border-radius: 20px;
+    padding: 10px 25px;
+  }
+  .flag-div img {
+    width: 18px;
+  }
+
+  .span-bg {
+    padding: 10px 45px;
+    border-radius: 20px;
+  }
+  .span-bg span {
+    font-size: 10px;
+  }
+
+  .span-bg:hover {
+    transition: none;
+  }
+  .toggle-bar {
+    display: none;
+  }
+
+  /* hero section start  */
+
+  .hero {
+    width: 100%;
+    margin-top: 0px;
+    padding-top: 120px;
+  }
+
+  .hero h1 {
+    font-size: 37px;
+  }
+  .design,
+  .development,
+  .creative,
+  .berlin {
+    font-size: 33px;
+  }
+
+  /* hero section end  */
+
+  /* header-sectionend  */
+
+  /* service section start  */
+
+  .service {
+    background-color: #fff;
+    padding: 3rem 5%;
+  }
+
+  .text-service p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.3;
+  }
+
+  .text-service p strong {
+    font-weight: 400;
+  }
+
+  .service h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  .service-container {
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .left-service {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .left-service span {
+    /* border-bottom: 1px solid black; */
+    /* font-size: 22px; */
+    line-height: 1.4;
+    font-size: 19px;
+  }
+
+  .right-service {
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .right-service img {
+    width: 20%;
+    margin-top: 5px;
+  }
+
+  .right-service p {
+    font-size: 18px;
+  }
+
+  .right-service button {
+    border: 1px solid black;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+  }
+
+  /* service container end  */
+
+  /* latest case study section start  */
+
+  .case-study {
+    padding: 2rem 3%;
+    padding-bottom: 4rem;
+    width: 100%;
+  }
+
+  .case-text {
+    padding: 0 5%;
+  }
+
+  .case-text h2 {
+    font-size: 30px;
+  }
+
+  .case-text button {
+    display: none;
+  }
+  .case-container {
+    margin: 0;
+    padding: 2% 2%;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .case-card {
+    order: 2;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 5% 5%;
+    gap: 1rem;
+    margin-top: 30px;
+  }
+  .case-card h3 {
+    font-size: 20px;
+  }
+  .case-card p {
+    font-size: 17px;
+    font-weight: 200;
+    width: 95%;
+  }
+
+  .case-img img {
+    border-radius: 8px;
+    object-fit: cover;
+    height: 180px;
+  }
+
+  .case-button {
+    padding: 11px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  .btn-line::after {
+    left: 75px;
+  }
+  .case-nav {
+    gap: 10px;
+    margin: 20px auto 0 auto;
+  }
+
+  .case-nav button {
+    padding: 12px 16px;
+    border-radius: 30px;
+  }
+
+  /* case study section enad  */
+
+  /* online market sectio n start */
+
+  .online-market {
+    background-image: url(./assets-mobiteam-2026-01-14/JPG/marketing-bg-optimized.jpg);
+    margin: 80px auto 50px auto;
+    min-height: 50vh;
+    border-radius: 15px;
+    color: white;
+    padding: 2rem 7%;
+    width: 95%;
+  }
+
+  .online-market h2 {
+    font-size: 25px;
+    text-align: left;
+  }
+
+  .icon-container {
+    flex-wrap: wrap;
+    padding: 1rem 10%;
+    gap: 2rem;
+  }
+
+  .icon-cards {
+    flex: 2;
+    /* width: 80%; */
+  }
+
+  .icon-cards i {
+    font-size: 25px;
+  }
+
+  .icon-cards span {
+    font-size: 20px;
+  }
+
+  /* online market section end  */
+
+  /* insightul section start  */
+
+  .insight-text h2 {
+    font-size: 25px;
+    font-weight: 600;
+  }
+
+  .img-div {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .left-img-div,
+  .right-img-div {
+    width: 100%;
+  }
+
+  .left-img-div {
+    margin-bottom: 520px;
+  }
+
+  .right-img-div {
+    margin-bottom: 210px;
+  }
+  .web-design {
+    padding: 12px 16px;
+    border-radius: 20px;
+    font-size: 10px;
+  }
+  .web-development {
+    padding: 12px 14px;
+    border-radius: 20px;
+    font-size: 10px;
+  }
+
+  .post-detail p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* insightful section end */
+
+  /* .feedback sec start  */
+
+  .feedback-container {
+    flex-direction: column;
+    padding-top: 35px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 1rem;
+  }
+
+  .para {
+    transform: none;
+    font-size: 20px;
+    position: relative;
+    left: 100px;
+    bottom: 40px;
+  }
+
+  .text-right p {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  .bottom-text {
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .bottom-text h5 {
+    font-size: 15px;
+    text-align: left;
+  }
+  /* .feedback sec end  */
+
+  /* founder section start  */
+
+  .founder-sec {
+    padding: 4rem 4%;
+  }
+
+  .founder-container {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .founder-name {
+    display: block;
+    font-size: 18px;
+    color: #121212;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .founder-text span {
+    display: none;
+  }
+
+  .founder-text h4 {
+    font-size: 25px;
+  }
+
+  .founder-text p {
+    font-weight: 400;
+    font-size: 16px;
+  }
+
+  /* founder section end  */
+}
